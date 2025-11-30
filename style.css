@@ -1,0 +1,186 @@
+body, html {
+    padding: 0;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+}
+
+/*HEADER  */
+
+.header {
+    width: 100%;  
+    background-color: purple;
+    background: linear-gradient(90deg, #06165f 0%, #3c00bc 100%);
+} 
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    margin:auto;
+    gap: 1rem;
+    max-width:1200px;
+
+}
+
+/*.... I can always take this out and re-do a full tutorial on how to add a media query to fix screen responsiveness for mobile websites.*/
+@media screen and (min-width: 355px) {
+    .header__inner {
+        justify-content: space-between;
+         padding: 0 20px;
+    }
+
+}
+
+.header__logo {
+    color: white;
+   
+    
+}
+
+@media screen and (min-width: 385px) {
+    .header__logo {
+    margin-top: 20;
+    }
+}
+
+
+.header__button {
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.header__button:hover {
+    cursor: pointer;
+    opacity: 0.75;
+}
+
+.header__btnGrp {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+
+.header__button--submit {
+background: orange;
+border: 0;
+}
+
+.header__button--signIn {
+    color: white;
+background: green
+
+}
+
+/*GENERAL */
+.mainContainer {   
+   margin: auto;
+}
+
+/*SEARCH */
+.search {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+    background-color: #E8EAF6
+}
+
+.search__Wrapper {
+    position:relative;
+     max-width: 350px;
+     width: 100%;
+
+}
+
+.search__title {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.search__input {
+    display: flex;
+    padding: 8px 30px 8px 8px ;
+    border-radius:20px;
+    width: 100%;
+    border: 1px solid lightgray;
+    
+}
+
+.search__searchIcon {
+    position: absolute;
+    top: 5px;
+    right: 8.5px;
+}
+
+/*FAQ*/
+
+.faq {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 80px auto;
+    max-width: 1200px;
+    
+
+
+}
+.faq__list {
+    display: flex;
+      flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    list-style-type: none;
+    padding: 20px;
+}
+.faq__list-item {
+    min-height: 8rem;
+    border-radius: 5px;
+    max-width: 300px;
+    width: 100%;
+    gap: 2rem;
+    padding: 20px;
+    border: 1px solid #ccc;
+
+
+}
+
+
+/*Footer*/
+
+.footer {
+    background: linear-gradient(90deg, #06165f 0%, #3c00bc 100%);
+    padding: 20px;
+    
+   
+}
+
+.footer__column {
+    flex-grow: 1;
+}
+
+.footer__content {
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 2rem;
+    justify-content: space-between;
+    color: white;
+    width: 100%;
+    max-width: 1200px;
+     
+
+
+
+
+}
+
+
+
+
